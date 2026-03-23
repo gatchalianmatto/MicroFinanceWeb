@@ -1,0 +1,118 @@
+/* 
+  MicroLend Institutional Design Language (Baliuag-Regional)
+  Optimized for Trust, Authority, and Conversions
+*/
+
+:root {
+  --sp-grid: 1rem;
+  --radius-pro: 1.25rem;
+  --shadow-pro: 0 10px 30px -5px rgba(0, 0, 0, 0.04), 0 8px 10px -6px rgba(0, 0, 0, 0.04);
+  --shadow-hover: 0 20px 40px -10px rgba(0, 0, 0, 0.08); /* Professional lift */
+}
+
+/* 🏢 Typography Extension */
+.tenant-hero h1 { font-size: 3.5rem; font-weight: 800; color: #0038FF; line-height: 1.1; margin-bottom: 1rem; }
+.tenant-hero p { font-size: 1.25rem; color: #64748B; margin-bottom: 2.5rem; max-width: 600px; line-height: 1.6; }
+
+/* 🏛️ Trust Framework (Horizontal Regulatory Badges) */
+.trust-bar { 
+  background-color: #FFFFFF; 
+  padding: 40px 0; 
+  border-top: 1px solid #F1F5F9; 
+  border-bottom: 1px solid #F1F5F9;
+}
+
+.trust-flex { 
+  display: flex !important; 
+  justify-content: center !important; 
+  align-items: center !important; 
+  gap: 60px !important; 
+  opacity: 0.6; 
+  filter: grayscale(1); 
+  transition: 0.3s;
+}
+.trust-flex:hover { opacity: 1; filter: grayscale(0); }
+
+.regulatory-badge {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-weight: 800;
+  font-size: 0.85rem;
+  color: #1E293B;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+.badge-circle { width: 48px; height: 48px; background: #F8FAFC; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.25rem; border: 1px solid #E2E8F0; }
+
+/* 🏦 Loan Product Architecture */
+.loan-product-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; padding: 120px 0; }
+.loan-product-card { 
+  padding: 45px; 
+  border-radius: var(--radius-pro); 
+  border: 1px solid #F1F5F9; 
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1); 
+  background-color: #FFFFFF; 
+  box-shadow: var(--shadow-pro);
+  display: flex;
+  flex-direction: column;
+}
+.loan-product-card:hover { 
+  transform: translateY(-12px); 
+  box-shadow: var(--shadow-hover); 
+  border-color: #0038FF; 
+}
+
+.product-label { 
+  font-weight: 800; 
+  font-size: 0.75rem; 
+  text-transform: uppercase; 
+  color: #0038FF; 
+  letter-spacing: 0.08em; 
+  margin-bottom: 1rem; 
+  display: block; 
+}
+
+/* 🧮 Interactive Calculator Component */
+.calculator-card { 
+  background: #FFFFFF !important; 
+  padding: 50px; 
+  border-radius: 2rem; 
+  border: 1px solid #F1F5F9 !important; 
+  box-shadow: 0 40px 100px -20px rgba(0, 0, 0, 0.08) !important; 
+  position: relative;
+  overflow: hidden;
+}
+
+.calc-form label { font-weight: 700; color: #1E293B; font-size: 0.9rem; margin-bottom: 1rem; display: block; }
+.calc-form input[type=range] { 
+  width: 100%; 
+  height: 10px; 
+  background: #F1F5F9; 
+  border-radius: 20px; 
+  appearance: none; 
+  margin: 15px 0 30px; 
+}
+.calc-form input[type=range]::-webkit-slider-thumb { 
+  appearance: none; width: 28px; height: 28px; background: #10B981; border-radius: 50%; border: 5px solid white; box-shadow: 0 10px 20px -5px rgba(16, 185, 129, 0.3); cursor: pointer;
+}
+
+.calc-result { 
+  background-color: #F8FAFC; 
+  border-radius: 1.5rem; 
+  padding: 35px; 
+  border: 1px solid #F1F5F9;
+  text-align: center;
+}
+
+.calc-result h2 { font-size: 3rem; font-weight: 800; color: #0038FF; margin-top: 10px; }
+.calc-result .result-label { font-size: 0.7rem; font-weight: 800; text-transform: uppercase; color: #94A3B8; letter-spacing: 0.08em; }
+
+/* 🔘 Term Selectors (Floating Pill Style) */
+.term-selector { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-top: 1rem; }
+.term-btn { height: 50px; border-radius: 14px; border: 1px solid #E2E8F0; background: white; font-weight: 800; display: flex; align-items: center; justify-content: center; transition: 0.3s; }
+.term-btn.active { background-color: #0038FF; color: white !important; border-color: #0038FF; box-shadow: 0 10px 20px -5px rgba(0, 56, 255, 0.2); }
+
+/* 🦶 Footer Architecture */
+.footer { background-color: #0F172A; padding: 120px 0 40px; }
+.footer-logo { font-size:2rem; font-weight:800; color: white; display: flex; align-items: center; gap: 15px; margin-bottom: 2rem; }
